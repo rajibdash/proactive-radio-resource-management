@@ -5,6 +5,7 @@
 
 namespace prb {
 
+/* what is under_cost and over_cost? it is capacity cost demand to be forecasted. */
  double optimal_quantile(double under_cost, double over_cost) {
     if (under_cost < 0.0 || over_cost < 0.0 || under_cost + over_cost <= 0.0) {
         throw std::invalid_argument("costs must be non-negative and not both zero");
