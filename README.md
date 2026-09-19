@@ -65,7 +65,7 @@ allocation = allocate_from_quantiles([0.4, 0.8, 1.2], q=0.9)
 5. Allocate PRBs using that quantile, subject to system capacity and policy constraints.
 6. Evaluate both forecast quality/calibration and operational cost.
 
-The paper reports evaluation on a real beam-level 5G traffic dataset and states that the goal-oriented approach lowers operational cost against MSE-trained baselines while preserving calibrated uncertainty; exact values are documented only when available in the source material. citeturn0academia12
+The paper reports evaluation on a real beam-level 5G traffic dataset and states that the goal-oriented approach lowers operational cost against MSE-trained baselines while preserving calibrated uncertainty; exact values are documented only when available in the source material.
 
 ## Citation
 
