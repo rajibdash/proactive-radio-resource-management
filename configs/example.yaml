@@ -1,0 +1,10 @@
+# Example configuration for the decision layer.
+# Values below are examples for software validation, not paper-reported settings.
+forecast:
+  model: unspecified  # DeepAR or TFT after exact paper settings are verified
+  horizon: unspecified
+allocation:
+  under_provisioning_cost: 9.0
+  over_provisioning_cost: 1.0
+  capacity: 1.0
+  quantile: derived
