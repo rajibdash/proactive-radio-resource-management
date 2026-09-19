@@ -1,14 +1,12 @@
-# Goal-Oriented Proactive Radio Resource Management
+# Goal-Oriented Proactive Radio Resource Management (forecasting for dynamic PRB allocation in 5G networks)
 
-This repository documents and provides a small, auditable implementation scaffold for the paper **“Goal-oriented probabilistic forecasting for dynamic PRB allocation in 5G networks”** by Oier Larumbe-Lizarraga, Roberto Pereira, and Cristian J. Vaca-Rubio.
-
-The source paper is preserved at [`2609.17297v2.pdf`](./2609.17297v2.pdf). The paper proposes probabilistic traffic forecasting for dynamic 5G physical resource block (PRB) allocation, with training and decisions aligned to asymmetric operational costs: under-provisioning can degrade service, while over-provisioning wastes capacity. The paper specifically discusses DeepAR and Temporal Fusion Transformer (TFT) models trained with pinball loss and selection of an allocation quantile from an operator cost matrix. citeturn0academia12
+A proposal of probabilistic traffic forecasting for dynamic 5G physical resource block (PRB) allocation, with training and decisions aligned to asymmetric operational costs: __under-provisioning__ can degrade service, while __over-provisioning__ wastes capacity. The paper specifically discusses DeepAR and Temporal Fusion Transformer (TFT) models trained with pinball loss and selection of an allocation quantile from an operator cost matrix. 
 
 ## Repository status
 
 This is a **research documentation and implementation scaffold**, not a claim of a complete reproduction. The paper's public abstract does not specify all dataset fields, forecast horizon, hyperparameters, cost values, or reported numerical tables; those details remain marked as unspecified rather than invented.
 
-## Layout
+## Layout(proposed)
 
 ```text
 .
